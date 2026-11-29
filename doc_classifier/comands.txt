@@ -1,0 +1,3 @@
+mkdir doc_classifier
+cd doc_classifier
+mkdir tests
